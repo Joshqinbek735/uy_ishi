@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirish Sahifasi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #fff;
+        }
+
+        .konteyner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 90%;
+            max-width: 1100px;
+        }
+
+        .kirish-qutisi {
+            width: 45%;
+        }
+
+        .kirish-qutisi h1 {
+            margin-bottom: 25px;
+            font-size: 26px;
+            font-weight: bold;
+            color: #e53935;
+        }
+
+        .kiritish-qutisi {
+            margin-bottom: 20px;
+        }
+
+        .kiritish-qutisi input {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 30px;
+            background: #f2f2f2;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .variantlar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .variantlar input {
+            margin-right: 5px;
+        }
+
+        .tugma {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 30px;
+            background: #f44336;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .tugma:hover {
+            background: #d32f2f;
+        }
+
+        .rasm-qismi {
+            width: 50%;
+            text-align: center;
+        }
+
+        .rasm-qismi img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="konteyner">
+        <div class="kirish-qutisi">
+            <h1 style="text-align: center;">User Login</h1>
+            <div class="kiritish-qutisi">
+                <input type="text" placeholder="User name">
+            </div>
+            <div class="kiritish-qutisi">
+                <input type="password" placeholder="password">
+            </div>
+            <div class="variantlar">
+                <label><input type="checkbox"> Remember</label>
+                <a href="#">Parolni unutdingizmi?</a>
+            </div>
+            <button class="tugma">KIRISH</button>
+        </div>
+        <div class="rasm-qismi">
+            <img src="image_2025-09-19_13-05-14.png" alt="Illyustratsiya">
+        </div>
+    </div>
+</body>
+
+</html>
